@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="TheGentry5 — Engineering notes">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e1e1e" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" fill="#0d1117"/>
+  <rect width="1200" height="240" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="239" fill="none" stroke="#242a31"/>
+
+  <!-- left rule -->
+  <rect x="72" y="72" width="4" height="96" fill="#f0f0f0"/>
+
+  <!-- handle -->
+  <text x="100" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="52" font-weight="700" fill="#f0f0f0" letter-spacing="-1">TheGentry5</text>
+
+  <!-- tagline -->
+  <text x="102" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="17" fill="#9aa4ae" letter-spacing="0.5">engineering notes  /  ops · llm apps · testing</text>
+
+  <!-- stack -->
+  <text x="102" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13" fill="#6b7681">java · spring boot · mybatis-plus · mysql · redis · milvus · vue · react · linux · docker · nginx · git</text>
+
+  <!-- right meta -->
+  <text x="1128" y="150" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13" fill="#5a646e">github.com/TheGentry5</text>
+  <line x1="960" y1="170" x2="1128" y2="170" stroke="#2b3138"/>
+</svg>
