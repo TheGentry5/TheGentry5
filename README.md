@@ -85,7 +85,7 @@ Java 17 + Spring Boot 3.5 的四模块后端（framework / infra-ai / mcp-server
 </td>
 <td width="50%" valign="top">
 
-**<a href="https://github.com/TheGentry5/factory-system">印刷厂 AI 排产系统</a>** · 制造业场景
+**<a href="https://github.com/TheGentry5/factory-system">印刷厂 AI 排产系统demo</a>** · 制造业场景
 
 React 19 + Vite + Ant Design 前端配 Express 服务，接入 DeepSeek 做排产建议与设备故障问答，附带应收应付财务模块和分组权限。
 
