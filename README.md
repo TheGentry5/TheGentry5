@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/TheGentry5?tab=repositories">仓库</a> &nbsp;·&nbsp;
-  <a href="mailto:2846667599@qq.com">邮箱</a>
+  <a href="mailto:huangzq_dev@163.com">邮箱</a>
 </p>
 
 <br>
@@ -30,19 +30,16 @@
 ### ▍技术栈
 
 **后端**
-`Java` `Spring Boot` `MyBatis-Plus` `Sa-Token`
+`Java` `Spring Boot` `MyBatis-Plus`
 
 **数据**
-`MySQL` `Redis` `Redisson` `Milvus`
+`MySQL` `Redis` `Milvus`
 
 **前端**
-`Vue 3` `Vite` `React` `Ant Design`
+`Vue 3` `React`
 
 **运维**
 `Linux` `Docker` `Nginx` `Git`
-
-**测试**
-`JUnit` `Mockito` `Postman`
 
 </td>
 </tr>
@@ -56,26 +53,6 @@
 <tr>
 <td width="50%" valign="top">
 
-**<a href="https://github.com/TheGentry5/RAG">Ragent</a>** · 企业级 RAG / Agent 平台
-
-Java 17 + Spring Boot 3.5 的四模块后端（framework / infra-ai / mcp-server / bootstrap）配 React 管理端。做的是知识库从上传到召回这一整条链路：Tika 解析文档、Milvus 存向量、Redis 缓存会话、S3 落原始文件。
-
-`Spring Boot` `Milvus` `MyBatis-Plus` `Sa-Token`
-
-</td>
-<td width="50%" valign="top">
-
-**<a href="https://github.com/TheGentry5/Frozen-seafood-traceability-system">冷冻海产品溯源系统</a>** · 食品安全溯源
-
-覆盖养殖 → 加工 → 批发 → 零售四环节的批号流转，链尾自动生成溯源码供消费者扫码查询。含冷链温度曲线与阈值告警、质量事件处置流程、管理端统计大屏。
-
-`Spring Boot` `Vue 3` `MySQL` `ECharts`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 **<a href="https://github.com/TheGentry5/SkyDelivery">苍穹外卖</a>** · 餐饮管理后台
 
 多模块 Spring Boot 后端配管理端，覆盖菜品、订单流转、购物车、员工权限与营业数据统计；WebSocket 推送实时来单，接入微信支付。
@@ -85,11 +62,11 @@ Java 17 + Spring Boot 3.5 的四模块后端（framework / infra-ai / mcp-server
 </td>
 <td width="50%" valign="top">
 
-**<a href="https://github.com/TheGentry5/factory-system">印刷厂 AI 排产系统demo</a>** · 制造业场景
+**<a href="https://github.com/TheGentry5/Frozen-seafood-traceability-system">冷冻海产品溯源系统</a>** · 食品安全溯源
 
-React 19 + Vite + Ant Design 前端配 Express 服务，接入 DeepSeek 做排产建议与设备故障问答，附带应收应付财务模块和分组权限。
+覆盖养殖 → 加工 → 批发 → 零售四环节的批号流转，链尾自动生成溯源码供消费者扫码查询。含冷链温度曲线与阈值告警、质量事件处置流程、管理端统计大屏。
 
-`React` `Express` `Ant Design` `DeepSeek API`
+`Spring Boot` `Vue 3` `MySQL` `ECharts`
 
 </td>
 </tr>
@@ -122,10 +99,8 @@ Spring Boot + MyBatis 实现的商户、探店笔记、优惠券下单与关注�
 | 方向 | 关注的具体问题 |
 | --- | --- |
 | **运维** | 单体服务从本地到服务器的完整部署链路、Nginx 反代与 HTTPS、容器化与日志排查 |
-| **大模型** | RAG 的召回质量怎么评估、文档切分与向量库选型、Agent 工具调用的失败兜底 |
 | **测试** | 接口用例怎么按业务链写、Mock 的边界在哪、回归清单如何避免漏项 |
 
-> 原则：只写自己真跑过的东西。没验证过的结论不写进来。
 
 ---
 
